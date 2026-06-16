@@ -28,6 +28,7 @@ logging.basicConfig(
     handlers=[logging.StreamHandler(), _file_handler],
 )
 logger = logging.getLogger(__name__)
+logging.getLogger("httpx").setLevel(logging.WARNING)
 
 
 def load_state() -> dict:
